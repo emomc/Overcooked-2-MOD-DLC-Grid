@@ -1,0 +1,15 @@
+/.build/
+/dist/
+/发布/
+/备份/
+*.dll
+*.exe
+*.pdb
+*.zip
+*.log
+*.bak
+*.layout
+.vs/
+.idea/
+Thumbs.db
+Desktop.ini
